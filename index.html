@@ -3,11 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <title>ساخت ویدیوهای آموزشی با کلاود (Claude)</title>
+  <title>ساخت ویدیوهای آموزشی با کلاود یا جمینای </title>
   <meta name="claude:viewport-fit-sides" content="cover">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Courier+Prime:wght@400;700&family=Kalam:wght@400;700&family=Patrick+Hand&family=Vazirmatn:wght@400;500;600;700;800&display=swap">
   <style>
+@font-face {
+  font-family: 'KFGQPC HAFS Uthmanic Script';
+  src: url('./fonts/HAFS.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
   :root {
   --desk: #E4E3DE;
   --paper: #FCFCFA;
@@ -217,7 +224,13 @@ textarea, .num {
 textarea::placeholder { color: #8C8F96; }
 textarea:focus, .num:focus { outline: none; box-shadow: -3px 3px 0 var(--blue); border-color: var(--blue); }
 #f-topic { min-height: 104px; }
-#f-script { min-height: 80px; }
+#f-script {
+  min-height: 80px;
+  font-family: 'KFGQPC HAFS Uthmanic Script', 'Vazirmatn', sans-serif;
+  font-size: 22px;
+  line-height: 2.1;
+  direction: rtl;
+}
 .err { color: var(--red); font-size: 15px; margin: 0; }
 .bad { border-color: var(--red) !important; animation: nudge .3s ease; }
 .linkish { align-self: flex-start; border: 0; background: none; padding: 2px 0; cursor: pointer; font-family: var(--marker); font-weight: 700; font-size: 15px; color: var(--blue); text-decoration: underline 2px; text-underline-offset: 4px; }
